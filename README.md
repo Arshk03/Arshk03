@@ -7,7 +7,7 @@ This GitHub is where I mess around with ideas, build projects, and learn by brea
 ---
 
 ## 👨‍💻 A bit about me
-- 🎓 Software Engineer graduate from York University
+- 🎓 Software Engineering graduate from York University
 - 🏆 Engineering award winner (Brash Award)
 - 🧠 Big fan of learning by building
 - 🚀 Interested in full-stack, systems, and scalable apps
