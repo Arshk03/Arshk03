@@ -1,13 +1,13 @@
 # Hi, I’m Arsh 👋
 
-I’m a **Software Engineering student at York University** who likes building things that actually work in the real world. I enjoy jumping between backend logic, databases, and frontends, especially when there’s something real time or interactive involved.
+I’m a **Software Engineer** who likes building things that actually work in the real world. I enjoy jumping between backend logic, databases, and frontends, especially when there’s something real time or interactive involved.
 
 This GitHub is where I mess around with ideas, build projects, and learn by breaking things (and fixing them).
 
 ---
 
 ## 👨‍💻 A bit about me
-- 🎓 Software Engineering @ York University (grad 2026)
+- 🎓 Software Engineer graduate from York University
 - 🏆 Engineering award winner (Brash Award)
 - 🧠 Big fan of learning by building
 - 🚀 Interested in full-stack, systems, and scalable apps
